@@ -17,5 +17,37 @@ In the Java programming language, all source code is first written in plain text
 ![image](https://user-images.githubusercontent.com/102629007/161835442-41657ed7-9a9b-4b78-aec7-f578b1af489b.png)
 
 
+Because the Java VM is available on many different operating systems, the same .class files are capable of running on Microsoft Windows, the Solaris™ Operating System (Solaris OS), Linux, or Mac OS. Some virtual machines, such as the Java SE HotSpot at a Glance, perform additional steps at runtime to give your application a performance boost. This includes various tasks such as finding performance bottlenecks and recompiling (to native code) frequently used sections of code.
+![image](https://user-images.githubusercontent.com/102629007/161836324-b938ee16-d9f6-4fb8-94e9-a914f3efc55f.png)
+
+
+The Java Platform
+A platform is the hardware or software environment in which a program runs. We've already mentioned some of the most popular platforms like Microsoft Windows, Linux, Solaris OS, and Mac OS. Most platforms can be described as a combination of the operating system and underlying hardware. The Java platform differs from most other platforms in that it's a software-only platform that runs on top of other hardware-based platforms.
+
+The Java platform has two components:
+
+The Java Virtual Machine
+The Java Application Programming Interface (API)
+You've already been introduced to the Java Virtual Machine; it's the base for the Java platform and is ported onto various hardware-based platforms.
+
+The API is a large collection of ready-made software components that provide many useful capabilities. It is grouped into libraries of related classes and interfaces; these libraries are known as packages. The next section, highlights some of the functionality provided by the API.
+
+
+![image](https://user-images.githubusercontent.com/102629007/161836608-f180722c-835a-4ec5-a8a0-ba9ccaa49a1b.png)
+
+
+Figure showing MyProgram.java, API, Java Virtual Machine, and Hardware-Based Platform
+The API and Java Virtual Machine insulate the program from the underlying hardware.
+
+As a platform-independent environment, the Java platform can be a bit slower than native code. However, advances in compiler and virtual machine technologies are bringing performance close to that of native code without threatening portability.
+
+The terms"Java Virtual Machine" and "JVM" mean a Virtual Machine for the Java platform.
+
+
+
+
+
+
+
 
 
