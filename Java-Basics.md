@@ -43,6 +43,20 @@ As a platform-independent environment, the Java platform can be a bit slower tha
 
 The terms"Java Virtual Machine" and "JVM" mean a Virtual Machine for the Java platform.
 
+JVM- Java Virtual Machine (JVM) is an abstract machine. It is a specification that provides runtime environment in which java bytecode can be executed.
+
+JRE: 
+![image](https://user-images.githubusercontent.com/102629007/161840219-4dc00d10-4aac-4959-9bce-fa818454e783.png)
+
+JDK: 
+![image](https://user-images.githubusercontent.com/102629007/161840272-7cb3cd10-8bb1-4e8c-a986-78631db58697.png)
+
+
+![image](https://user-images.githubusercontent.com/102629007/161840478-235085f8-6fda-480b-8535-c66d3317734e.png)
+
+
+
+
 
 
 
