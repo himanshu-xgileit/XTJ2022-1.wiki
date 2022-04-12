@@ -1,10 +1,10 @@
-1.Write a Java Program to reverse a string without using String inbuilt function reverse().
+## 1.Write a Java Program to reverse a string without using String inbuilt function reverse().
 Ex. Input: Hello Output: olleH
 
-2.Write a Java Program to count the number of letters in a word without using function length()/size().
+## 2.Write a Java Program to count the number of letters in a word without using function length()/size().
 Ex. Input: Hello Output: 5
 
-3.Java Program to check if a vowel is present in the string? Also find out its position.
+### 3.Java Program to check if a vowel is present in the string? Also find out its position.
 Ex. Input: Hello Output: yes (position 2)
 
 4.If a=1,b=2,c=3 …… then find out what is the number of your name.
