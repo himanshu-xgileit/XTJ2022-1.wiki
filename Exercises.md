@@ -12,17 +12,18 @@ Ex. Input: Hello Output: yes (position 2)
 ### 5.Write a Java Program to find the second-highest number in an array.
 
 ### 6.Write a program to print below Triangle 
- 1
- 2 3
- 4 5 6
- 7 8 9 10
+1<br/>
+2 3<br/>
+4 5 6<br/>
+7 8 9 10<br/>
 
 ### 7. Write a program to print below Triangle 
-     A
-    B B
-   C C C
-  D D D D
- E E E E E
+`#####A` <br/>
+`####B B`<br/>
+`###C C C` <br/>
+`##D D D D` <br/>
+`#E E E E E`
+
 
 ### 8.Pass date of birth as input and find out how may years/months/days it has till today without using date or calendar library
 Ex. Input: 1/1/2022 output: Years: 0, Months: 3, Days: 90
