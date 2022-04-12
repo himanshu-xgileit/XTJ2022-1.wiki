@@ -1,4 +1,4 @@
-### ## 1.Write a Java Program to reverse a string without using String inbuilt function reverse().
+### 1.Write a Java Program to reverse a string without using String inbuilt function reverse().
 Ex. Input: Hello Output: olleH
 
 ### 2.Write a Java Program to count the number of letters in a word without using function length()/size().
